@@ -53,7 +53,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "=/unstable/communications/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/communications/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -65,7 +65,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "/unstable/communications",
+                        url: "/v1/communications",
                         qs: {
                             limit: 200,
                         },
@@ -486,7 +486,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "POST",
-                        url: "=/unstable/notes/customers/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/notes/customers/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -498,7 +498,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "=/unstable/customers/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/customers/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -510,7 +510,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "/unstable/customers",
+                        url: "/v1/customers",
                         qs: {
                             limit: 200,
                         },
@@ -829,7 +829,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "POST",
-                        url: "=/unstable/notes/leads/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/notes/leads/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -841,7 +841,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "POST",
-                        url: "=/unstable/leads/{{encodeURIComponent($parameter[\"id\"])}}/activity",
+                        url: "=/v1/leads/{{encodeURIComponent($parameter[\"id\"])}}/activity",
                     },
                 },
             },
@@ -853,7 +853,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "=/unstable/leads/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/leads/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -865,7 +865,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "/unstable/leads",
+                        url: "/v1/leads",
                         qs: {
                             limit: 200,
                         },
@@ -893,7 +893,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "PATCH",
-                        url: "=/unstable/flags/leads/{{encodeURIComponent($parameter[\"id\"])}}/{{encodeURIComponent($parameter[\"flag_id\"])}}",
+                        url: "=/v1/flags/leads/{{encodeURIComponent($parameter[\"id\"])}}/{{encodeURIComponent($parameter[\"flag_id\"])}}",
                     },
                 },
             },
@@ -1425,7 +1425,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "POST",
-                        url: "=/unstable/notes/repair_orders/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/notes/repair_orders/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -1437,7 +1437,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "=/unstable/repair_orders/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/repair_orders/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -1449,7 +1449,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "/unstable/repair_orders",
+                        url: "/v1/repair_orders",
                         qs: {
                             limit: 200,
                         },
@@ -1477,7 +1477,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "PATCH",
-                        url: "=/unstable/flags/repair_orders/{{encodeURIComponent($parameter[\"id\"])}}/{{encodeURIComponent($parameter[\"flag_id\"])}}",
+                        url: "=/v1/flags/repair_orders/{{encodeURIComponent($parameter[\"id\"])}}/{{encodeURIComponent($parameter[\"flag_id\"])}}",
                     },
                 },
             },
@@ -1949,7 +1949,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "POST",
-                        url: "=/unstable/notes/inventory_units/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/notes/inventory_units/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -1961,7 +1961,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "=/unstable/inventory_units/{{encodeURIComponent($parameter[\"id\"])}}",
+                        url: "=/v1/inventory_units/{{encodeURIComponent($parameter[\"id\"])}}",
                     },
                 },
             },
@@ -1973,7 +1973,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "GET",
-                        url: "/unstable/inventory_units",
+                        url: "/v1/inventory_units",
                         qs: {
                             limit: 200,
                         },
@@ -2001,7 +2001,7 @@ export const properties: INodeProperties[] = [
                 routing: {
                     request: {
                         method: "PATCH",
-                        url: "=/unstable/flags/inventory_units/{{encodeURIComponent($parameter[\"id\"])}}/{{encodeURIComponent($parameter[\"flag_id\"])}}",
+                        url: "=/v1/flags/inventory_units/{{encodeURIComponent($parameter[\"id\"])}}/{{encodeURIComponent($parameter[\"flag_id\"])}}",
                     },
                 },
             },
@@ -2458,7 +2458,7 @@ export const properties: INodeProperties[] = [
 
 export const resources: Record<string, { listPath: string; choice: string; simplify: string[] }> = {
     communication: {
-        listPath: "/unstable/communications",
+        listPath: "/v1/communications",
         choice: "{customer.name} · {channel} · {subject}",
         simplify: [
             "id",
@@ -2474,7 +2474,7 @@ export const resources: Record<string, { listPath: string; choice: string; simpl
         ],
     },
     customer: {
-        listPath: "/unstable/customers",
+        listPath: "/v1/customers",
         choice: "{name} · {contact.email}",
         simplify: [
             "id",
@@ -2490,7 +2490,7 @@ export const resources: Record<string, { listPath: string; choice: string; simpl
         ],
     },
     inventory_unit: {
-        listPath: "/unstable/inventory_units",
+        listPath: "/v1/inventory_units",
         choice: "{year} {make} {model} {trim} · {stock_number}",
         simplify: [
             "id",
@@ -2506,7 +2506,7 @@ export const resources: Record<string, { listPath: string; choice: string; simpl
         ],
     },
     lead: {
-        listPath: "/unstable/leads",
+        listPath: "/v1/leads",
         choice: "{customer.name} · {vehicle_of_interest.description}",
         simplify: [
             "id",
@@ -2522,7 +2522,7 @@ export const resources: Record<string, { listPath: string; choice: string; simpl
         ],
     },
     repair_order: {
-        listPath: "/unstable/repair_orders",
+        listPath: "/v1/repair_orders",
         choice: "{number} · {customer.name} · {vehicle.description}",
         simplify: [
             "id",
